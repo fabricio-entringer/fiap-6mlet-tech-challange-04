@@ -1,0 +1,18 @@
+# preditc
+POST http://127.0.0.1:8000/predict
+Content-Type: application/json
+
+{"days": 5}
+
+###
+
+
+# Model info
+GET http://127.0.0.1:8000/model/info
+Content-Type: application/json
+
+###
+
+# Model info
+GET http://127.0.0.1:8000/metrics
+Content-Type: application/json
